@@ -24,3 +24,6 @@ To re-run after editing the file, add `--replace`. This repo has no `sanity.cli.
 
 ## nyayasearch.ndjson
 Nyaya Search project and two journal posts, as drafts. Import the same way: `npx sanity dataset import sanity-drafts/nyayasearch.ndjson production`. In-body images use an `imageUrl` field; if the imageBlock schema only takes an uploaded image, re-add those three charts in Studio.
+
+## tidebreak.ndjson
+Tidebreak project and one journal post ("Only the server knows where the ships are"), as drafts, generated from `src/data/tidebreak.ts`. Import the same way: `npx sanity dataset import sanity-drafts/tidebreak.ndjson production`. The project's demo link is https://tidebreak.ambade.me. In-body images use an `imageUrl` field, as in the Nyaya drafts.
