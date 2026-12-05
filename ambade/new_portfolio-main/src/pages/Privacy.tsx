@@ -62,7 +62,12 @@ export default function Privacy() {
 
             <h2>What these sites collect themselves</h2>
             <ul>
-              <li>There are no accounts for visitors, and no analytics or tracking of my own.</li>
+              <li>There are no accounts for visitors.</li>
+              <li>
+                tidebreak.ambade.me uses Cloudflare Web Analytics to count visits. It does not set
+                cookies or use local storage, does not follow you across other sites, and reports only
+                totals such as page views, referring sites, browser type and country.
+              </li>
               <li>
                 The contact form does not send anything to a server. It opens your own email app with
                 the message filled in, and I receive only what you choose to send.
@@ -84,7 +89,7 @@ export default function Privacy() {
             <h2>Services these sites rely on</h2>
             <p>Loading a page means your browser connects to these providers, which receive your IP address and browser details:</p>
             <ul>
-              <li><strong>Cloudflare</strong> hosts both sites and keeps standard request logs for security and reliability.</li>
+              <li><strong>Cloudflare</strong> hosts both sites, keeps standard request logs for security and reliability, and provides Web Analytics on tidebreak.ambade.me.</li>
               <li><strong>Google Fonts</strong> serves the fonts on ambade.me.</li>
               <li><strong>Sanity</strong> serves the project and journal content on ambade.me.</li>
               <li><strong>Google AdSense</strong> serves ads, as described above.</li>
