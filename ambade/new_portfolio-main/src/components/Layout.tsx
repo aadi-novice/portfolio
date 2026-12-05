@@ -48,6 +48,7 @@ export default function Layout() {
               <li><a className="link" href="https://github.com/aadi-novice">GitHub</a></li>
               <li><a className="link" href="https://www.are.na/aditya-ambade/channels">Are.na</a></li>
               <li><a className="link" href="mailto:aditya@ambade.me">Email</a></li>
+              <li><Link className="link" to="/privacy">Privacy</Link></li>
             </ul>
             <p className="meta">©2026 cherenkov Digital</p>
           </div>
